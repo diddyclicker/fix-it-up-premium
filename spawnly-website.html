@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08090d">
+<title>SPAWNLY — Premium Spawn Alerts</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#08090d;--panel:#101219;--panel2:#141722;--line:#252936;--muted:#858b9b;--text:#f4f5fb;--purple:#9b7bff;--cyan:#73e5dc;--green:#70e0a1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#21153b 0,transparent 34%),var(--bg);color:var(--text);font-family:Manrope, sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff0d}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:1.8px}.logo{height:34px;width:34px;border-radius:11px;background:linear-gradient(135deg,var(--purple),#5b43bd);display:grid;place-items:center;box-shadow:0 0 28px #9b7bff45}.logo svg{width:19px}.navlinks{display:flex;gap:30px;color:#a8adbb;font-size:13px}.navlinks a:hover{color:white}.navright{display:flex;align-items:center;gap:16px}.status{font:11px 'DM Mono';color:var(--green);display:flex;align-items:center;gap:8px}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:10px;font-weight:800;font-size:12px;border:1px solid transparent;transition:.2s;cursor:pointer}.btn-primary{background:linear-gradient(120deg,#a58aff,#7859e9);color:white;box-shadow:0 8px 30px #8765f833}.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 34px #8765e955}.btn-ghost{border-color:var(--line);background:#ffffff05;color:#e5e6ee}.btn-ghost:hover{background:#ffffff0c}.hero{padding:105px 0 74px;text-align:center;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #9b7bff45;background:#9b7bff12;color:#c5b5ff;border-radius:30px;padding:8px 13px;font:10px 'DM Mono';letter-spacing:1.4px;text-transform:uppercase}.hero h1{font-size:clamp(43px,7vw,76px);line-height:1.02;letter-spacing:-4px;margin:25px auto 18px;max-width:850px}.gradient{background:linear-gradient(100deg,#b7a4ff 10%,#83e9e0 90%);background-clip:text;-webkit-background-clip:text;color:transparent}.hero p{color:#a1a6b5;max-width:570px;line-height:1.8;font-size:15px;margin:0 auto 28px}.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.hero-note{font:10px 'DM Mono';color:#6e7483;margin-top:18px}.preview{max-width:890px;margin:58px auto 0;border:1px solid #343044;background:linear-gradient(145deg,#151622,#0d1017);border-radius:17px;padding:17px;box-shadow:0 35px 100px #0009,0 0 70px #8c6bff13;text-align:left;position:relative}.preview:before{content:"";position:absolute;inset:-1px;border-radius:17px;background:linear-gradient(120deg,#a58aff55,transparent 35%,#73e5dc33);pointer-events:none;z-index:-1}.windowbar{display:flex;align-items:center;justify-content:space-between;padding:1px 3px 15px;border-bottom:1px solid var(--line);font:10px 'DM Mono';color:#9298a8}.lights{display:flex;gap:5px}.lights i{height:6px;width:6px;border-radius:50%;background:#464957}.dash{display:grid;grid-template-columns:1.2fr .8fr;gap:14px;padding-top:15px}.dashbox{background:#0b0e14;border:1px solid #222734;border-radius:12px;padding:17px}.dashhead{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;margin-bottom:14px}.live{font:9px 'DM Mono';color:var(--green);letter-spacing:1px}.alert{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #ffffff0c}.itemicon{width:37px;height:37px;display:grid;place-items:center;border-radius:10px;background:#9b7bff18;font-size:17px}.alertinfo{flex:1}.alertinfo strong{display:block;font-size:11px}.alertinfo small{color:#777e8d;font:9px 'DM Mono'}.rarity{font:9px 'DM Mono';color:var(--cyan);border:1px solid #73e5dc33;padding:5px 7px;border-radius:5px}.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.stat{background:#151925;border:1px solid #252b39;border-radius:9px;padding:12px}.stat small{display:block;color:#82899a;font:9px 'DM Mono';margin-bottom:7px}.stat strong{font-size:20px}.stat strong span{font-size:10px;color:var(--green);margin-left:4px}.activity{margin-top:12px;color:#81889a;font:9px 'DM Mono';line-height:2}.section{padding:85px 0}.section-top{text-align:center;margin-bottom:38px}.kicker{font:10px 'DM Mono';letter-spacing:2px;color:var(--purple);text-transform:uppercase}.section h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.8px;margin:12px 0}.section-top p{color:var(--muted);font-size:13px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature,.pricecard,.step{background:linear-gradient(145deg,#131620,#0e1118);border:1px solid var(--line);border-radius:14px;padding:24px}.featureicon{height:39px;width:39px;border-radius:11px;background:#9b7bff18;color:#b9a6ff;display:grid;place-items:center;font-size:18px;margin-bottom:19px}.feature h3{font-size:15px;margin:0 0 9px}.feature p{font-size:12px;line-height:1.8;color:#9298a7;margin:0}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stepnum{font:11px 'DM Mono';color:var(--purple);margin-bottom:22px}.step h3{font-size:14px;margin:0 0 8px}.step p{font-size:12px;color:#9298a7;line-height:1.8;margin:0}.pricing{max-width:450px;margin:auto}.pricecard{padding:30px;position:relative}.pricecard .plan{font:10px 'DM Mono';letter-spacing:1.5px;color:#b9a6ff}.price{font-size:43px;font-weight:800;letter-spacing:-2px;margin:12px 0 2px}.price small{font-size:12px;letter-spacing:0;color:#888f9e;font-weight:500}.price-desc{font-size:12px;color:#9298a7;margin-bottom:22px}.included{list-style:none;padding:0;margin:0 0 25px}.included li{padding:11px 0;border-top:1px solid #ffffff0c;color:#c9cbd5;font-size:12px}.included li:before{content:"✓";color:var(--green);margin-right:10px}.pricecard .btn{width:100%}.fineprint{text-align:center;color:#666d7c;font:9px 'DM Mono';margin-top:13px}.faq{max-width:700px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:17px 0}.faq summary{cursor:pointer;font-size:13px;font-weight:700;list-style:none}.faq summary:after{content:"+";float:right;color:var(--purple);font-size:18px}.faq details[open] summary:after{content:"−"}.faq p{font-size:12px;color:#9298a7;line-height:1.8;margin:12px 0 0}footer{border-top:1px solid var(--line);padding:27px 0;color:#707787;font:10px 'DM Mono'}.footerinner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.mobilemenu{display:none}
+@media(max-width:720px){.navlinks{display:none}.status{display:none}.hero{padding:76px 0 45px}.hero h1{letter-spacing:-2.5px}.dash{grid-template-columns:1fr}.preview{margin-top:38px}.features,.steps{grid-template-columns:1fr}.section{padding:65px 0}.wrap{width:min(100% - 30px,1120px)}}
+</style>
+</head>
+<body>
+<nav class="wrap">
+  <a class="brand" href="#"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 10-13h-7l0-7Z"/></svg></span> SPAWNLY</a>
+  <div class="navlinks"><a href="#features">Features</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+  <div class="navright"><span class="status"><i class="dot"></i> SYSTEM ONLINE</span><a class="btn btn-ghost" href="#pricing">Get access ↗</a></div>
+</nav>
+<main>
+<section class="hero wrap">
+  <div class="eyebrow"><i class="dot"></i> FIX IT UP · PREMIUM ALERTS</div>
+  <h1>Never miss a<br><span class="gradient">rare spawn again.</span></h1>
+  <p>Get fast, clear alerts when valuable and rare things spawn in Fix It Up. One private Discord community. The information you care about, right when it happens.</p>
+  <div class="hero-actions"><a class="btn btn-primary" href="#pricing">Get premium access <span>→</span></a><a class="btn btn-ghost" href="#how">See how it works</a></div>
+  <div class="hero-note">PRIVATE DISCORD ACCESS · LIVE SPAWN NOTIFICATIONS</div>
+  <div class="preview">
+    <div class="windowbar"><span class="lights"><i></i><i></i><i></i></span><span>SPAWNLY / LIVE FEED</span><span>DEMO PREVIEW</span></div>
+    <div class="dash">
+      <div class="dashbox">
+        <div class="dashhead"><span>Recent spawn alerts</span><span class="live">● LIVE FEED</span></div>
+        <div class="alert"><div class="itemicon">✦</div><div class="alertinfo"><strong>Mythic Engine</strong><small>Just now · Fix It Up</small></div><span class="rarity">MYTHIC</span></div>
+        <div class="alert"><div class="itemicon">⚡</div><div class="alertinfo"><strong>Turbo Kit</strong><small>2 min ago · Fix It Up</small></div><span class="rarity">RARE</span></div>
+        <div class="alert"><div class="itemicon">◈</div><div class="alertinfo"><strong>Neon Wheels</strong><small>6 min ago · Fix It Up</small></div><span class="rarity">EPIC</span></div>
+      </div>
+      <div class="dashbox">
+        <div class="dashhead"><span>Alert overview</span><span style="color:#858b9b;font:9px 'DM Mono'">TODAY</span></div>
+        <div class="statgrid"><div class="stat"><small>ALERTS SENT</small><strong>24</strong></div><div class="stat"><small>RARE SPAWNS</small><strong>08</strong></div><div class="stat"><small>MYTHIC</small><strong>03</strong></div><div class="stat"><small>STATUS</small><strong style="font-size:14px;color:var(--green)">Online</strong></div></div>
+        <div class="activity">● WEBHOOK CONNECTION<br>● DISCORD DELIVERY<br>● ALERT MONITORING</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section wrap" id="features">
+  <div class="section-top"><div class="kicker">WHY SPAWNLY</div><h2>Built for the best finds.</h2><p>Everything you need to stay updated without watching the game all day.</p></div>
+  <div class="features">
+    <article class="feature"><div class="featureicon">◉</div><h3>Fast spawn alerts</h3><p>Get notified in the private Discord when a configured valuable spawn is detected by the alert system.</p></article>
+    <article class="feature"><div class="featureicon">✧</div><h3>Rare-only signal</h3><p>Focus on the spawns that matter. Alerts can be filtered by rarity, value or custom rules.</p></article>
+    <article class="feature"><div class="featureicon">⌁</div><h3>Discord delivery</h3><p>One clear place for updates, alert history and community announcements.</p></article>
+  </div>
+</section>
+<section class="section wrap" id="how">
+  <div class="section-top"><div class="kicker">GETTING STARTED</div><h2>Three steps. That's it.</h2><p>From premium access to your first alert.</p></div>
+  <div class="steps">
+    <article class="step"><div class="stepnum">01 / ACCESS</div><h3>Choose premium</h3><p>Get your premium access through the official checkout or server owner.</p></article>
+    <article class="step"><div class="stepnum">02 / JOIN</div><h3>Join the Discord</h3><p>Use your invite to enter the private Fix It Up alert community.</p></article>
+    <article class="step"><div class="stepnum">03 / NOTIFICATIONS</div><h3>Catch the alerts</h3><p>Keep notifications enabled and see supported rare-spawn alerts as they arrive.</p></article>
+  </div>
+</section>
+<section class="section wrap" id="pricing">
+  <div class="section-top"><div class="kicker">SIMPLE ACCESS</div><h2>Unlock the alert feed.</h2><p>One membership. Access to the private community.</p></div>
+  <div class="pricing"><div class="pricecard"><div class="plan">SPAWNLY / PREMIUM</div><div class="price">€— <small>/ month</small></div><div class="price-desc">Set your price and billing period before launch.</div><ul class="included"><li>Private Fix It Up Discord invite</li><li>Configured rare-spawn notifications</li><li>Access to the alert channel</li><li>Community updates</li></ul><a class="btn btn-primary" href="https://discord.com/" target="_blank" rel="noopener">Join the community ↗</a></div><div class="fineprint">Replace this button with your real invite or checkout link.</div></div>
+</section>
+<section class="section wrap" id="faq">
+  <div class="section-top"><div class="kicker">QUESTIONS</div><h2>Good to know.</h2></div>
+  <div class="faq">
+    <details><summary>What is Spawnly?</summary><p>Spawnly is a concept premium alert service for the Fix It Up community. It shares configured spawn notifications through Discord.</p></details>
+    <details><summary>Are alerts actually live?</summary><p>This website currently shows sample preview alerts. Live alerts require a working, authorized event source and a backend that sends notifications to Discord.</p></details>
+    <details><summary>How do I get access?</summary><p>Use the official invite or checkout link supplied by the service owner. The example button must be replaced before launch.</p></details>
+  </div>
+</section>
+</main>
+<footer><div class="wrap footerinner"><span>© 2026 SPAWNLY. COMMUNITY PROJECT.</span><span>NOT AFFILIATED WITH THE CREATORS OF FIX IT UP.</span></div></footer>
+</body>
+</html>
